@@ -1,0 +1,253 @@
+.tabla{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+font-size:17px;
+}
+
+.tabla th{
+background:#6b4226;
+color:white;
+padding:15px;
+}
+
+.tabla td{
+border:1px solid #ccc;
+padding:15px;
+text-align:left;
+}
+
+.tabla tr:nth-child(even){
+background:#f7f7f7;
+}
+
+.tabla tr:hover{
+background:#ffe9c4;
+transition:0.3s;
+}
+
+@media(max-width:768px){
+
+.tabla{
+font-size:14px;
+}
+
+.tabla th,
+.tabla td{
+padding:10px;
+}
+
+}
+ /* ===== ANIMACIONES GENERALES ===== */
+
+.tarjeta{
+transition:0.4s;
+animation:aparecer 1s;
+}
+
+.tarjeta:hover{
+
+transform:translateY(-8px);
+box-shadow:0 15px 25px rgba(0,0,0,0.3);
+
+}
+
+
+@keyframes aparecer{
+
+from{
+
+opacity:0;
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+
+/* ===== IMÁGENES ===== */
+
+.tarjeta img{
+
+transition:0.5s;
+
+}
+
+
+.tarjeta img:hover{
+
+transform:scale(1.05);
+
+}
+
+
+/* ===== BARRA SUPERIOR DE PROGRESO ===== */
+
+#progreso{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+height:6px;
+
+background:#d4a017;
+
+width:0%;
+
+z-index:2000;
+
+}
+
+
+/* ===== BOTONES MEJORADOS ===== */
+
+button{
+
+transition:0.3s;
+
+}
+
+
+button:hover{
+
+transform:scale(1.08);
+
+}
+
+
+/* ===== TÍTULOS ===== */
+
+h2{
+
+text-shadow:2px 2px 3px #ccc;
+
+}
+
+
+/* ===== TABLA COMPARATIVA ===== */
+
+.tabla{
+
+border-radius:10px;
+
+overflow:hidden;
+
+}
+
+
+/* ===== MODO OSCURO ===== */
+
+.oscuro{
+
+background:#1e1e1e;
+
+color:white;
+
+}
+
+
+.oscuro .tarjeta{
+
+background:#333;
+
+color:white;
+
+}
+
+
+.oscuro h2{
+
+color:#ffd166;
+
+}
+
+
+.oscuro nav{
+
+background:#000;
+
+}
+
+
+/* ===== BOTÓN MODO OSCURO ===== */
+
+
+#modo{
+
+position:fixed;
+
+right:20px;
+
+bottom:20px;
+
+background:#222;
+
+color:white;
+
+border-radius:50%;
+
+width:55px;
+
+height:55px;
+
+font-size:20px;
+
+}
+
+.noticia img{
+
+width:100%;
+
+height:140px;
+
+object-fit:cover;
+
+border-radius:10px;
+
+margin-bottom:15px;
+
+}
+
+
+.noticia{
+
+background:#fff8e7;
+
+border-left:8px solid #8b5a2b;
+
+}
+
+
+.noticia h3{
+
+font-family:Georgia, serif;
+
+color:#5b3715;
+
+}
+
+
+.noticia small{
+
+color:#777;
+
+font-style:italic;
+
+}
+
+
+.noticia:hover{
+
+transform:scale(1.03);
+
+}
